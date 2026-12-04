@@ -1,8 +1,10 @@
-# Shift Over — Game Manual
+# SHIFT OVER
 
-Nov 17, 2026 · @Robert
+**Game Program instructions**
+For the Atari 2600 Video Computer System. One player. 4K cartridge.
+<!-- cover: ../images/shiftover-title.png -->
 
-For the Atari 2600. One player, one joystick.
+---
 
 ## Your job tonight
 
@@ -12,27 +14,42 @@ The elevators have gone haywire. They run up and down on their own and won't sto
 
 Lights out. Shift over.
 
-## Controls
+---
 
-The joystick does everything during the game; the fire button only starts it.
+## Getting started
+
+1. Plug a joystick into the LEFT CONTROLLER jack.
+2. Insert the cartridge and switch the console on.
+3. The title screen appears. Nothing moves, the tune plays, and **SHIFT OVER** blinks in the second shaft.
+4. Press **GAME SELECT** to choose which night to start on, 1 to 7.
+5. Press the **red button** or **GAME RESET** to start. Movement and silence mean the game is on.
+
+## Console controls
 
 | Control | On the title screen | During the game |
 | --- | --- | --- |
-| Joystick left or right | Nothing | Screen 1: walk to the next shaft. Screen 2: jump to the next shaft. |
-| Joystick up or down | Nothing you'd expect | Screen 1: move up or down a row. Screen 2: not used. |
-| Fire button | Start the game | Not used |
-| Game Select | Choose which night to start on, 1 to 7 | Not used |
-| Game Reset | Start the game | Not used |
+| GAME SELECT | Chooses which night to start on, 1 to 7 | Not used |
+| GAME RESET | Starts the game | Not used |
+| DIFFICULTY switches | Not used | Not used |
+| TV TYPE | Not used | Not used |
 
-On the title screen nothing moves, the tune plays, and SHIFT OVER blinks in the second shaft. Movement and silence mean the game is on.
+## Joystick controls
 
-The difficulty switches and the Color/B&W switch are not used.
+The joystick does everything during the game; the red button only starts it.
+
+| Control | On the title screen | During the game |
+| --- | --- | --- |
+| Stick left or right | Nothing | Screen 1: walk to the next shaft. Screen 2: jump to the next shaft. |
+| Stick up or down | Nothing you'd expect | Screen 1: move up or down a row. Screen 2: not used. |
+| Red button | Starts the game | Not used |
+
+---
 
 ## Screen 1: the running elevators
 
 Walk from the left side to the right without touching an elevator car.
 
-![Screen 1 on the first night, with its parts numbered](manual_screen1.png)
+![Screen 1 on the first night, with its parts numbered](../images/shiftover-screen1.png)
 
 1. **Score.**
 2. **Night.** Which night of the week you're on, 1 to 7.
@@ -55,7 +72,7 @@ How it works:
 
 There are no floors here, and no walking. He leaves the mop behind and jumps from platform to platform, then steps off onto a floor whose lights are still on.
 
-![Screen 2 with its parts numbered](manual_screen2.png)
+![Screen 2 with its parts numbered](../images/shiftover-screen2.png)
 
 1. **The ledge.** Where you start, at the height you left screen 1. It's solid; you can't fall from it.
 2. **Platform.** The only thing in a shaft you can stand on. Nothing on this screen is red: red is for the cars on screen 1.
@@ -71,21 +88,7 @@ How it works:
 - **Reaching a floor.** In the last shaft, push right when you're level with lit windows. He jumps across, the lights blink out, and you go back to screen 1 for the next floor.
 - **Finishing the night.** Put out the lights on all five floors.
 
-## The shift clock, lives and score
-
-You have 45 seconds and three lives to reach each floor.
-
-- **Shift clock.** The bar along the bottom starts full each time you set out from the left of screen 1. It turns red for the last quarter. If it runs out, you lose a life.
-- **Lives.** You start with three. Lose one and you go back to the start of screen 1, with a full clock. Floors you've already darkened stay dark.
-- **Bonus life.** Finishing a night gives you a life back, up to three.
-- **Game over.** When the last life goes, the screen freezes and turns grey, then the title screen returns.
-
-| You do this | Points |
-| --- | --- |
-| Put out the lights on one floor | 1 |
-| Finish all five floors in a night | 5 more |
-
-A whole night is worth 10 points, and the score stops at 99. The title screen shows the best score since the console was switched on.
+---
 
 ## The seven nights
 
@@ -107,6 +110,28 @@ Every night the elevators run faster and the shift is shorter. The building fill
 - **The middle shaft** never fails and never reverses.
 - **Colours.** Each night has its own, so you can tell at a glance which night it is.
 
+---
+
+## Scoring
+
+| You do this | Points |
+| --- | --- |
+| Put out the lights on one floor | 1 |
+| Finish all five floors in a night | 5 more |
+
+A whole night is worth 10 points, and the score stops at 99. The title screen shows the best score since the console was switched on.
+
+## The shift clock, lives and the end of the game
+
+You have 45 seconds and three lives to reach each floor.
+
+- **Shift clock.** The bar along the bottom starts full each time you set out from the left of screen 1. It turns red for the last quarter. If it runs out, you lose a life.
+- **Lives.** You start with three. Lose one and you go back to the start of screen 1, with a full clock. Floors you've already darkened stay dark.
+- **Bonus life.** Finishing a night gives you a life back, up to three.
+- **Game over.** When the last life goes, the screen freezes and turns grey, then the title screen returns.
+
+---
+
 ## Tips from the day shift
 
 - **Don't wait for a clear run on screen 1.** There almost never is one. Cross a shaft at a time, and step up or down a row to let a car go by.
@@ -114,5 +139,26 @@ Every night the elevators run faster and the shift is shorter. The building fill
 - **Use the shaft before the last one to change height.** Neighbouring shafts run opposite ways, so if the last shaft is carrying you away from the floor you want, ride its neighbour first.
 - **A flickering platform is a warning, not a trap.** You have a moment to get off.
 - **When in doubt, head for the middle.** It's the one shaft that never lets you down.
-- **Practise the hard nights.** Game Select on the title screen lets you start on any night.
+- **Practise the hard nights.** GAME SELECT on the title screen lets you start on any night.
 - **Bored on the title screen?** Try the joystick.
+
+---
+
+## Playing in the Stella emulator
+
+Stella's standard keys, unless you have changed them:
+
+| Console or joystick | Key |
+| --- | --- |
+| GAME SELECT | F1 |
+| GAME RESET | F2 |
+| Joystick | Arrow keys |
+| Red button | Space |
+
+---
+
+## About
+
+Build 15, 2026-11-17. Made by Robert Gremillion.
+
+AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
