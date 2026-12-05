@@ -162,3 +162,5 @@ Stella's standard keys, unless you have changed them:
 Build 15, 2026-11-17. Made by Robert Gremillion.
 
 AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
+
+Free to play, share and hack, not to sell. Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For cartridges or other commercial use, contact Robert Gremillion.

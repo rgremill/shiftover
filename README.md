@@ -33,3 +33,7 @@ Build 15, 2026-11-17.
 Made by Robert Gremillion. AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
 
 The source code is not part of this repository.
+
+## License
+
+Free to play, share and hack, not to sell: [CC BY-NC-SA 4.0](LICENSE.md). For cartridges or any other commercial use, contact Robert Gremillion first.
