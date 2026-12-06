@@ -29,7 +29,7 @@ Lights out. Shift over.
 | Control | On the title screen | During the game |
 | --- | --- | --- |
 | GAME SELECT | Chooses which night to start on, 1 to 7 | Not used |
-| GAME RESET | Starts the game | Not used |
+| GAME RESET | Starts the game | Starts a new game, at any time. Hold it down and the game waits at the start. |
 | DIFFICULTY switches | Not used | Not used |
 | TV TYPE | Not used | Not used |
 
@@ -129,6 +129,7 @@ You have 45 seconds and three lives to reach each floor.
 - **Lives.** You start with three. Lose one and you go back to the start of screen 1, with a full clock. Floors you've already darkened stay dark.
 - **Bonus life.** Finishing a night gives you a life back, up to three.
 - **Game over.** When the last life goes, the screen freezes and turns grey, then the title screen returns.
+- **Starting again.** Press GAME RESET at any time, even during the game over, for a new game on the night you chose. Your score so far still counts toward the best score.
 
 ---
 
@@ -159,7 +160,7 @@ Stella's standard keys, unless you have changed them:
 
 ## About
 
-Build 15, 2026-11-17. Made by Robert Gremillion.
+Build 16, 2026-12-06. Made by Robert Gremillion.
 
 AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
 

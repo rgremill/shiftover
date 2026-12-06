@@ -26,7 +26,7 @@ Press fire to start. Game Select on the title screen picks the night to start on
 
 ## Version
 
-Build 15, 2026-11-17.
+Build 16, 2026-12-06. GAME RESET now starts a new game at any time, and two rare bugs are fixed (a picture roll on night 7, and a fall from the very bottom of a shaft).
 
 ## About
 
