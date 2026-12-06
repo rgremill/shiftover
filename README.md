@@ -26,7 +26,7 @@ Press fire to start. Game Select on the title screen picks the night to start on
 
 ## Version
 
-Build 16, 2026-12-06. GAME RESET now starts a new game at any time, and two rare bugs are fixed (a picture roll on night 7, and a fall from the very bottom of a shaft).
+Build 17, 2026-12-06. Softer sound effects, and the title-screen easter egg is gone. Build 16 made GAME RESET start a new game at any time and fixed two rare bugs (a picture roll on night 7, and a fall from the very bottom of a shaft).
 
 ## About
 

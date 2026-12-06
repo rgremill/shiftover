@@ -141,7 +141,6 @@ You have 45 seconds and three lives to reach each floor.
 - **A flickering platform is a warning, not a trap.** You have a moment to get off.
 - **When in doubt, head for the middle.** It's the one shaft that never lets you down.
 - **Practise the hard nights.** GAME SELECT on the title screen lets you start on any night.
-- **Bored on the title screen?** Try the joystick.
 
 ---
 
@@ -160,7 +159,7 @@ Stella's standard keys, unless you have changed them:
 
 ## About
 
-Build 16, 2026-12-06. Made by Robert Gremillion.
+Build 17, 2026-12-06. Made by Robert Gremillion.
 
 AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
 
