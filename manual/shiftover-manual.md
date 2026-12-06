@@ -10,7 +10,7 @@ For the Atari 2600 Video Computer System. One player. 4K cartridge.
 
 It's the end of the night shift, and you can't clock off until the lights are out on all five floors.
 
-The elevators have gone haywire. They run up and down on their own and won't stop for anyone, so the only way across the building is straight through the shafts. Grab your mop, get to every floor, and switch off the lights before the sun comes up.
+Everything in the building has gone haywire. Down on the packing floor the conveyor belts and the big press are running on their own, and up in the tower the elevators won't stop for anyone. The only way across is straight through. Grab your mop, get to every floor, and switch off the lights before the sun comes up.
 
 Lights out. Shift over.
 
@@ -20,7 +20,7 @@ Lights out. Shift over.
 
 1. Plug a joystick into the LEFT CONTROLLER jack.
 2. Insert the cartridge and switch the console on.
-3. The title screen appears. Nothing moves, the tune plays, and **SHIFT OVER** blinks in the second shaft.
+3. The title screen appears. Nothing moves, the tune plays, and **SHIFT OVER** blinks in the second lane.
 4. Press **GAME SELECT** to choose which night to start on, 1 to 7.
 5. Press the **red button** or **GAME RESET** to start. Movement and silence mean the game is on.
 
@@ -39,34 +39,38 @@ The joystick does everything during the game; the red button only starts it.
 
 | Control | On the title screen | During the game |
 | --- | --- | --- |
-| Stick left or right | Nothing | Screen 1: walk to the next shaft. Screen 2: jump to the next shaft. |
-| Stick up or down | Nothing you'd expect | Screen 1: move up or down a row. Screen 2: not used. |
+| Stick left or right | Nothing | Screen 1: walk left or right. Screen 2: jump to the next shaft. |
+| Stick up or down | Nothing you'd expect | Screen 1: walk up or down. Screen 2: not used. |
 | Red button | Starts the game | Not used |
 
 ---
 
-## Screen 1: the running elevators
+## Screen 1: the packing floor
 
-Walk from the left side to the right without touching an elevator car.
+You're looking down on the packing floor. Walk from the left side to the right without touching anything that moves.
 
-![Screen 1 on the first night, with its parts numbered](../images/shiftover-screen1.png)
+![Screen 1 on the third night, when all five lanes are running, with its parts numbered](../images/shiftover-screen1.png)
 
 1. **Score.**
 2. **Night.** Which night of the week you're on, 1 to 7.
 3. **Lives.** One mark for each life left.
 4. **You.** The janitor, cap on, mop out in front.
-5. **Elevator car.** Touch any car and you lose a life.
-6. **Freight elevator.** The big one in the middle shaft. Just as deadly.
-7. **Shift clock.** The bar shrinks as your time runs out.
+5. **Boxes on a conveyor belt.** The two outside lanes have belts, and the boxes ride them.
+6. **Crate.**
+7. **The press.** Two heads that slam together in the middle lane, then open again.
+8. **Box.** The lane between the press and the right-hand belt.
+9. **Shift clock.** The bar shrinks as your time runs out.
+
+Touch a box, a crate or the press and you lose a life.
 
 How it works:
 
-- **Walking.** Push left or right to walk to the next shaft; hold it to keep walking. Push up or down to move one row. Each row takes a fresh push.
-- **Turning back.** If a car is coming, push the other way in mid-step and he turns round.
-- **The cars.** Neighbouring shafts run in opposite directions, each at its own speed.
-- **Quiet shafts.** On Monday two of the five shafts stand empty, and on Tuesday one. From Wednesday all five are running.
-- **The sky.** It starts dark and gets lighter as the clock runs down. Daylight means you're late.
-- **Getting out.** Reach the far right and you move on to screen 2. The row you leave on is the height you start at over there, so pick it before you step off.
+- **Walking.** Push the stick any way, diagonals too, and he walks for as long as you hold it. Let go and he stops right where he is.
+- **Safe floor.** The plain floor between the lanes is safe. Stop there and let a box go by.
+- **The lanes.** Neighbouring lanes run in opposite directions, each at its own speed. The two belts always run the same way.
+- **The press.** It stays open for a while, then slams shut with a white flash and a crash, holds, and opens again. While it's open you can get through its middle, but not near the top or bottom, where its pistons are; the opening gets smaller each night. Don't be in its lane when it slams.
+- **Quiet lanes.** On Monday the crate lane and the lane beside the press stand empty, and on Tuesday that second one is still empty. From Wednesday all five are running.
+- **Getting out.** Walk off the far right and you move on to screen 2. The height you leave at is the height you start at over there, so pick it before you step off.
 
 ## Screen 2: the open shafts
 
@@ -75,14 +79,14 @@ There are no floors here, and no walking. He leaves the mop behind and jumps fro
 ![Screen 2 with its parts numbered](../images/shiftover-screen2.png)
 
 1. **The ledge.** Where you start, at the height you left screen 1. It's solid; you can't fall from it.
-2. **Platform.** The only thing in a shaft you can stand on. Nothing on this screen is red: red is for the cars on screen 1.
+2. **Platform.** The only thing in a shaft you can stand on. Nothing on this screen is red: red is for danger on screen 1.
 3. **Lit floor.** Lights still on. This is where you're going.
 4. **Dark floor.** Already done. You can't step off here.
 5. **Top and bottom of the shaft.** Ride a platform into either and you lose a life.
 
 How it works:
 
-- **Leaving the ledge.** You can't walk up or down here. Push right: he jumps as soon as a platform comes within reach, and not before. Once he has jumped there is no going back to the ledge.
+- **Leaving the ledge.** You can't walk up or down here. If you're still holding the stick when you arrive, let go first. Then push right: he jumps as soon as a platform comes within reach, and not before. Once he has jumped there is no going back to the ledge.
 - **Riding.** A platform carries you up or down. Neighbouring shafts run in opposite directions, and which way round changes every time you arrive.
 - **Jumping.** Push left or right to jump to the next shaft. Each jump takes a fresh push: let go of the stick before the next one. He can drop onto a platform up to twice his height below him, or hop up to one just above his head. If nothing is in reach, he falls.
 - **Reaching a floor.** In the last shaft, push right when you're level with lit windows. He jumps across, the lights blink out, and you go back to screen 1 for the next floor.
@@ -92,22 +96,22 @@ How it works:
 
 ## The seven nights
 
-Every night the elevators run faster and the shift is shorter. The building fills up over the first three nights, and from Tuesday the elevators start to break down.
+Every night everything runs faster and the shift is shorter. The packing floor fills up over the first three nights, the press opens a little less each night, and from Tuesday things start to break down.
 
-| Night | Day | Elevator speed | Shift clock | New trouble |
+| Night | Day | Speed | Shift clock | New trouble |
 | --- | --- | --- | --- | --- |
-| 1 | Monday | Normal | 45 seconds | None. Only three shafts are running on screen 1. Learn the building. |
-| 2 | Tuesday | 1.25 times | 42 seconds | A fourth shaft on screen 1. Reversing elevators on screen 1 and faulty elevators on screen 2. |
-| 3 | Wednesday | 1.5 times | 39 seconds | All five shafts running on screen 1 |
+| 1 | Monday | Normal | 45 seconds | None. Only three lanes are running on screen 1, and the press opens widest. Learn the building. |
+| 2 | Tuesday | 1.25 times | 42 seconds | A fourth lane on screen 1. Reversing lanes on screen 1 and faulty elevators on screen 2. |
+| 3 | Wednesday | 1.5 times | 39 seconds | All five lanes running on screen 1 |
 | 4 | Thursday | 1.75 times | 36 seconds | Faults and reversals come sooner |
 | 5 | Friday | 2 times | 33 seconds | Sooner still |
 | 6 | Saturday | 2.25 times | 30 seconds | Sooner still |
-| 7 | Sunday | 2.5 times | 30 seconds | The worst night. It repeats for as long as you last. |
+| 7 | Sunday | 2.5 times | 30 seconds | The worst night: the narrowest, fastest press. It repeats for as long as you last. |
 
-- **Within a night.** Each floor you finish makes every elevator a little faster, so the fifth floor is always harder than the first.
-- **Faulty elevators.** The platforms in one shaft flicker and a warning beep sounds. They're still safe while they flicker. Then they vanish, and anyone standing on one falls. They come back, and another shaft takes its turn.
-- **Reversing elevators.** The cars in one shaft flicker with the same beep, then turn round and run the other way.
-- **The middle shaft** never fails and never reverses.
+- **Within a night.** Each floor you finish makes everything a little faster, so the fifth floor is always harder than the first.
+- **Faulty elevators.** On screen 2, the platforms in one shaft flicker and a warning beep sounds. They're still safe while they flicker. Then they vanish, and anyone standing on one falls. They come back, and another shaft takes its turn.
+- **Reversing lanes.** On screen 1, the boxes or crates in one lane flicker with the same beep, then turn round and run the other way.
+- **The middle** is steady: the press never reverses, and the middle shaft on screen 2 never fails.
 - **Colours.** Each night has its own, so you can tell at a glance which night it is.
 
 ---
@@ -135,11 +139,12 @@ You have 45 seconds and three lives to reach each floor.
 
 ## Tips from the day shift
 
-- **Don't wait for a clear run on screen 1.** There almost never is one. Cross a shaft at a time, and step up or down a row to let a car go by.
-- **Choose your row before you leave screen 1.** You can't change height on the ledge, so a good exit row saves you a wait.
+- **Use the gaps on screen 1.** The floor between the lanes is safe. Cross a lane at a time and wait in the gap for your moment. But keep an eye on the clock: waiting costs time.
+- **Time the press.** Cross its lane while it's open, and stay away from the top and bottom. The flash means it has just slammed: it will open again soon.
+- **Choose your height before you leave screen 1.** You can't change height on the ledge, so a good exit height saves you a wait.
 - **Use the shaft before the last one to change height.** Neighbouring shafts run opposite ways, so if the last shaft is carrying you away from the floor you want, ride its neighbour first.
 - **A flickering platform is a warning, not a trap.** You have a moment to get off.
-- **When in doubt, head for the middle.** It's the one shaft that never lets you down.
+- **On screen 2, when in doubt, head for the middle.** It's the one shaft that never lets you down.
 - **Practise the hard nights.** GAME SELECT on the title screen lets you start on any night.
 
 ---
@@ -159,8 +164,8 @@ Stella's standard keys, unless you have changed them:
 
 ## About
 
-Build 17, 2026-12-06. Made by Robert Gremillion.
+Build 24, 2026-12-06. Made by Robert Gremillion.
 
-AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's.
+AI assisted: the code was written with Claude, and the design, direction and play testing are Robert's. The packing floor on screen 1 grew from an idea and a demo by Dave C on the AtariAge forums.
 
 Free to play, share and hack, not to sell. Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For cartridges or other commercial use, contact Robert Gremillion.

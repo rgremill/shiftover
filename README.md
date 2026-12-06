@@ -4,7 +4,7 @@ A game for the Atari 2600. NTSC, 4K, one joystick.
 
 ![Shift Over title screen](images/shiftover-title.png)
 
-It's the end of the night shift, and the janitor can't clock off until the lights are out on all five floors. The elevators have gone haywire, so the only way across the building is straight through the shafts, and it has to be done before the sun comes up.
+It's the end of the night shift, and the janitor can't clock off until the lights are out on all five floors. Everything has gone haywire: the conveyor belts and the big press on the packing floor, and the elevators in the tower. The only way across is straight through, and it has to be done before the sun comes up.
 
 Lights out. Shift over.
 
@@ -26,7 +26,7 @@ Press fire to start. Game Select on the title screen picks the night to start on
 
 ## Version
 
-Build 17, 2026-12-06. Softer sound effects, and the title-screen easter egg is gone. Build 16 made GAME RESET start a new game at any time and fixed two rare bugs (a picture roll on night 7, and a fall from the very bottom of a shaft).
+Build 24, 2026-12-06. Screen 1 is now a packing floor seen from above: conveyor belts, crates and a press that slams shut, with free walking in every direction. Earlier builds softened the sound effects, removed the title-screen easter egg, made GAME RESET start a new game at any time, and fixed two rare bugs.
 
 ## About
 
